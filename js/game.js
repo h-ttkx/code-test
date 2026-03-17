@@ -27,7 +27,8 @@ class SnakeGame {
         
         // 分数
         this.score = 0;
-        this.highScore = localStorage.getItem('snakeHighScore') || 0;
+        const storedHighScore = localStorage.getItem('snakeHighScore');
+        this.highScore = storedHighScore ? parseInt(storedHighScore, 10) : 0;
         
         // 游戏循环
         this.gameLoop = null;
